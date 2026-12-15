@@ -12,11 +12,7 @@ class Cowsh < Formula
   end
 
   depends_on arch: :arm64
-  depends_on :macos
-
-  on_macos do
-    depends_on macos: :sequoia
-  end
+  depends_on macos: :sequoia
 
   def install
     if build.head?
